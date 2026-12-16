@@ -43,9 +43,9 @@ English · [Italiano](README.it.md)
 
 ## 💬 Someone moved into your desktop
 
-Two desktop companions come with the launcher. You can talk to them about anything: the AI that writes their replies runs on your own PC, so your chats stay with you.
+<img src="images/who-is-there.png" alt="Two mysterious silhouettes whispering on the desktop" width="100%">
 
-<img src="images/together.png" alt="They talk to you, and to each other" width="100%">
+Two desktop companions come with the launcher. You can talk to them about anything: the AI that writes their replies runs on your own PC, so your chats stay with you.
 
 ### 💚 Chibi Monika
 
@@ -60,6 +60,8 @@ An add-on for Monika After Story. Kind words raise her real affection in MAS. Sh
 Works on her own, without Monika After Story. Sunny, clumsy and sharper than she looks. Tell her something good and she'll seal it in a happy bottle, to open together on a bad day.
 
 ### Have both?
+
+<img src="images/together.png" alt="They talk to you, and to each other" width="100%">
 
 They visit each other, chat, share cookies and argue about crooked bows.
 

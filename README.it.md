@@ -43,9 +43,9 @@ Ne scegli una e premi Gioca. Il gioco originale non viene mai modificato.
 
 ## 💬 Qualcuno si è trasferito sul tuo desktop
 
-Con il launcher arrivano due compagne da desktop. Puoi parlarci di tutto: l'IA che scrive le loro risposte gira sul tuo PC, quindi le chat restano a te.
+<img src="images/who-is-there.png" alt="Due sagome misteriose che bisbigliano sul desktop" width="100%">
 
-<img src="images/together.png" alt="Parlano con te, e tra di loro" width="100%">
+Con il launcher arrivano due compagne da desktop. Puoi parlarci di tutto: l'IA che scrive le loro risposte gira sul tuo PC, quindi le chat restano a te.
 
 ### 💚 Chibi Monika
 
@@ -60,6 +60,8 @@ Un'aggiunta per Monika After Story. Le parole gentili fanno salire il suo affett
 Funziona da sola, senza Monika After Story. Solare, maldestra e più sveglia di quanto sembri. Raccontale una cosa bella e la chiuderà in una bottiglia felice, da aprire insieme in una giornata no.
 
 ### Le hai tutte e due?
+
+<img src="images/together.png" alt="Parlano con te, e tra di loro" width="100%">
 
 Vanno a trovarsi, chiacchierano, si dividono i biscotti e discutono di fiocchi storti.
 
