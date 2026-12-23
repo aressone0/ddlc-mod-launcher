@@ -5,7 +5,9 @@
 **A library for your Doki Doki Literature Club mods.**<br>
 Pick one, press Play. Your original game is never modified.
 
-<a href="https://github.com/aressone0/ddlc-mod-launcher/releases/latest/download/DDLC-Plus-Mod-Launcher-Setup.exe"><img src="images/download.png" alt="Download for Windows" width="300"></a>
+<a href="https://github.com/aressone0/ddlc-mod-launcher/releases/latest/download/DDLC-Plus-Mod-Launcher-Setup.exe"><img src="images/download.png" alt="Download for Windows" width="300"></a><br>
+<a href="https://github.com/aressone0/ddlc-mod-launcher/releases/download/android-v0.1.0/DDLC-Mod-Launcher-Android.apk"><img src="images/download-android.png" alt="Download for Android" width="300"></a><br>
+<sub>Android 8 or newer, first test version · <a href="#-on-android">How to install</a></sub>
 
 [![Version](https://img.shields.io/github/v/release/aressone0/ddlc-mod-launcher?style=for-the-badge&label=version&color=ff5fa2&labelColor=b7549b)](https://github.com/aressone0/ddlc-mod-launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/aressone0/ddlc-mod-launcher/DDLC-Plus-Mod-Launcher-Setup.exe?style=for-the-badge&label=downloads&color=ff5fa2&labelColor=b7549b)](https://github.com/aressone0/ddlc-mod-launcher/releases)
@@ -83,6 +85,16 @@ They visit each other, chat, share cookies and argue about crooked bows.
 | Chibi Monika | The same, plus Monika After Story from the Workshop |
 
 **Updates come to you.** When a new version comes out, the launcher shows you what's new and updates in one click. Your mods, saves and settings stay.
+
+## 📱 On Android
+
+The Library, the Workshop and the two chibis, on your phone. This is a **first test version**: so far it has only been tried on an emulator.
+
+1. **[Download the app](https://github.com/aressone0/ddlc-mod-launcher/releases/download/android-v0.1.0/DDLC-Mod-Launcher-Android.apk)**, open it and allow installs from this source.
+2. Get DDLC for Windows from [ddlc.moe](https://ddlc.moe) (free) and pick the zip in the app.
+3. Install [JoiPlay](https://joiplay.net), the free app that runs the games, and its Ren'Py 7.7.1 plugin. The app guides you.
+
+Monika After Story and The Normal Visual Novel were tested, the other mods weren't yet. New versions come out in the [releases](https://github.com/aressone0/ddlc-mod-launcher/releases).
 
 ## ❓ Questions
 
