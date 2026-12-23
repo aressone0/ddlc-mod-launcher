@@ -10,7 +10,7 @@ Ne scegli una e premi Gioca. Il gioco originale non viene mai modificato.
 <sub>Android 8 o successivi, prima versione di prova · <a href="#-su-android">Come si installa</a></sub>
 
 [![Versione](https://img.shields.io/github/v/release/aressone0/ddlc-mod-launcher?style=for-the-badge&label=versione&color=ff5fa2&labelColor=b7549b)](https://github.com/aressone0/ddlc-mod-launcher/releases/latest)
-[![Download](https://img.shields.io/github/downloads/aressone0/ddlc-mod-launcher/DDLC-Plus-Mod-Launcher-Setup.exe?style=for-the-badge&label=download&color=ff5fa2&labelColor=b7549b)](https://github.com/aressone0/ddlc-mod-launcher/releases)
+[![Download](https://img.shields.io/github/downloads/aressone0/ddlc-mod-launcher/DDLC-Plus-Mod-Launcher-Setup.exe?style=for-the-badge&displayAssetName=false&label=download&color=ff5fa2&labelColor=b7549b)](https://github.com/aressone0/ddlc-mod-launcher/releases)
 ![Windows 10 e 11](https://img.shields.io/badge/windows-10%20%7C%2011-ff5fa2?style=for-the-badge&labelColor=b7549b)
 
 [English](README.md) · Italiano
