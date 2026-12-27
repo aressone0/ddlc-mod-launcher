@@ -6,8 +6,9 @@
 Pick one, press Play. Your original game is never modified.
 
 <a href="https://github.com/aressone0/ddlc-mod-launcher/releases/latest/download/DDLC-Plus-Mod-Launcher-Setup.exe"><img src="images/download.png" alt="Download for Windows" width="300"></a><br>
+<a href="https://github.com/aressone0/ddlc-mod-launcher/releases/download/linux-v1.16.0/DDLC-Mod-Launcher-Linux"><img src="images/download-linux.png" alt="Download for Linux" width="300"></a><br>
 <a href="https://github.com/aressone0/ddlc-mod-launcher/releases/download/android-v0.1.0/DDLC-Mod-Launcher-Android.apk"><img src="images/download-android.png" alt="Download for Android" width="300"></a><br>
-<sub>Android 8 or newer, first test version · <a href="#-on-android">How to install</a></sub>
+<sub>Linux and Android (8 or newer) are first test versions · How to install: <a href="#-on-linux">Linux</a>, <a href="#-on-android">Android</a></sub>
 
 [![Version](https://img.shields.io/github/v/release/aressone0/ddlc-mod-launcher?style=for-the-badge&label=version&color=ff5fa2&labelColor=b7549b)](https://github.com/aressone0/ddlc-mod-launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/aressone0/ddlc-mod-launcher/DDLC-Plus-Mod-Launcher-Setup.exe?style=for-the-badge&displayAssetName=false&label=downloads&color=ff5fa2&labelColor=b7549b)](https://github.com/aressone0/ddlc-mod-launcher/releases)
@@ -91,6 +92,16 @@ They visit each other, chat, share cookies and argue about crooked bows. You can
 | Chibi Monika | The same, plus Monika After Story from the Workshop |
 
 **Updates come to you.** When a new version comes out, the launcher shows you what's new and updates in one click. Your mods, saves and settings stay.
+
+## 🐧 On Linux
+
+The same launcher as on Windows, chibis included, in a single file for 64-bit PCs. This is a **first test version**: so far it has only been tried on Xubuntu 26.04.
+
+1. **[Download the file](https://github.com/aressone0/ddlc-mod-launcher/releases/download/linux-v1.16.0/DDLC-Mod-Launcher-Linux)**, right-click it, open **Properties** and allow it to run as a program.
+2. Double-click it. If you like, it adds itself to your applications menu.
+3. Get DDLC from [ddlc.moe](https://ddlc.moe) (free, choose the Windows version) or from Steam. If the launcher can't find it, pick its folder in **Settings**.
+
+Steam Deck, other distributions and DDLC Plus (which needs Steam's Proton) haven't been tried yet. If you try one, tell us how it went in the [issues](https://github.com/aressone0/ddlc-mod-launcher/issues). MonikA.I isn't available, because it's a Windows program.
 
 ## 📱 On Android
 
