@@ -47,7 +47,7 @@ Ne scegli una e premi Gioca. Il gioco originale non viene mai modificato.
 
 <img src="images/who-is-there.png" alt="Due sagome misteriose che bisbigliano sul desktop" width="100%">
 
-Con il launcher arrivano due compagne da desktop. Puoi parlarci di tutto: l'IA che scrive le loro risposte gira sul tuo PC, quindi le chat restano a te.
+Con il launcher arrivano tre compagne da desktop. Puoi parlarci di tutto: l'IA che scrive le loro risposte gira sul tuo PC, quindi le chat restano a te.
 
 ### 💚 Chibi Monika
 
@@ -61,11 +61,17 @@ Un'aggiunta per Monika After Story. Le parole gentili fanno salire il suo affett
 
 Funziona da sola, senza Monika After Story. Solare, maldestra e più sveglia di quanto sembri. Raccontale una cosa bella e la chiuderà in una bottiglia felice, da aprire insieme in una giornata no.
 
-### Le hai tutte e due?
+### 🧁 Chibi Natsuki
+
+<img src="images/chibi-natsuki.png" alt="Chibi Natsuki con la sua pasticceria" width="100%">
+
+Funziona da sola anche lei. Sbuffa, nega tutto, e poi ti fa un favore. Nella sua piccola pasticceria fate i cupcake insieme: scegli impasto, glassa e decorazioni, li togli dal forno in tempo e lei li giudica. I più belli restano in vetrina.
+
+### Ne hai più di una?
 
 <img src="images/together.png" alt="Parlano con te, e tra di loro" width="100%">
 
-Vanno a trovarsi, chiacchierano, si dividono i biscotti e discutono di fiocchi storti.
+Vanno a trovarsi, chiacchierano, si dividono i biscotti e discutono di fiocchi storti. Puoi anche regalare a una di loro un cupcake fatto con Natsuki.
 
 <div align="center">
 <img src="images/twirl.gif" alt="Sayori fa le giravolte finché le gira la testa, e Monika la guarda" width="640">
@@ -81,14 +87,14 @@ Vanno a trovarsi, chiacchierano, si dividono i biscotti e discutono di fiocchi s
 |---|---|
 | Qualsiasi mod | La tua copia del gioco per cui è fatta la mod |
 | Quasi tutte le mod del Workshop | Il DDLC originale del 2017, [gratis su Steam](https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/) |
-| Chibi Sayori | Il DDLC originale e, per chattare, [Ollama](https://ollama.com) (gratis) |
+| Chibi Sayori, Chibi Natsuki | Il DDLC originale e, per chattare, [Ollama](https://ollama.com) (gratis) |
 | Chibi Monika | Le stesse cose, più Monika After Story dal Workshop |
 
 **Gli aggiornamenti arrivano da soli.** Quando esce una versione nuova, il launcher ti mostra le novità e si aggiorna con un clic. Mod, partite e impostazioni restano.
 
 ## 📱 Su Android
 
-La Libreria, il Workshop e le due chibi, sul telefono. È una **prima versione di prova**: finora è stata provata solo su un emulatore.
+La Libreria, il Workshop, Chibi Monika e Chibi Sayori, sul telefono. È una **prima versione di prova**: finora è stata provata solo su un emulatore.
 
 1. **[Scarica l'app](https://github.com/aressone0/ddlc-mod-launcher/releases/download/android-v0.1.0/DDLC-Mod-Launcher-Android.apk)**, aprila e consenti l'installazione da questa fonte.
 2. Prendi DDLC per Windows da [ddlc.moe](https://ddlc.moe) (gratis) e scegli lo zip nell'app.
